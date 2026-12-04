@@ -308,6 +308,85 @@ body {
 }
 
 
+/* Responsive styling for iPhone 11 Pro and iPhone 11 banners */
+
+@media (max-width: 768px) {
+
+    /* Adjust the inner content width */
+    .second-hightlight-wrapper .internal-wrapper,
+    .third-highlight-wrapper .internal-wrapper {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Adjust both banner sections */
+    .second-hightlight-wrapper,
+    .third-highlight-wrapper {
+        height: auto;
+        min-height: 600px;
+        box-sizing: border-box;
+        padding: 48px 16px 0;
+        background-position: center bottom;
+        background-size: cover;
+    }
+
+    /* Product titles */
+    .second-hightlight-wrapper .title-wraper,
+    .third-highlight-wrapper .title-wraper {
+        font-size: 42px;
+        line-height: 1.1;
+    }
+
+    /* Product descriptions */
+    .second-hightlight-wrapper .description-wrapper,
+    .third-highlight-wrapper .description-wrapper {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    /* Center the links */
+    .second-hightlight-wrapper .links-wrapper ul,
+    .third-highlight-wrapper .links-wrapper ul {
+        display: flex;
+        justify-content: center;
+        gap: 22px;
+        flex-wrap: wrap;
+    }
+
+    .second-hightlight-wrapper .links-wrapper ul li,
+    .third-highlight-wrapper .links-wrapper ul li {
+        padding-right: 0;
+    }
+}
+
+/* Smaller mobile screens */
+@media (max-width: 480px) {
+
+    .second-hightlight-wrapper,
+    .third-highlight-wrapper {
+        min-height: 540px;
+        padding: 36px 12px 0;
+    }
+
+    .second-hightlight-wrapper .title-wraper,
+    .third-highlight-wrapper .title-wraper {
+        font-size: 34px;
+    }
+
+    .second-hightlight-wrapper .description-wrapper,
+    .third-highlight-wrapper .description-wrapper {
+        font-size: 18px;
+    }
+
+    .second-hightlight-wrapper .price-wrapper,
+    .third-highlight-wrapper .price-wrapper {
+        font-size: 0.8em;
+        line-height: 1.5;
+    }
+}
+
+
 
 
 
